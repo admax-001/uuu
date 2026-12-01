@@ -6,9 +6,6 @@
     "dev": "wrangler pages dev public",
     "deploy": "wrangler pages deploy public"
   },
-  "dependencies": {
-    "hono": "^4.7.2"
-  },
   "devDependencies": {
     "typescript": "^5.7.3",
     "wrangler": "^4.0.0"
